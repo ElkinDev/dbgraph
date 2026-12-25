@@ -11,7 +11,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - **Runtime dependencies updated for published advisories.** `@modelcontextprotocol/sdk`,
   `mssql` (with `tedious`), `mongodb`, `mysql2` and their transitive packages move to
-  patched versions.
+  patched versions. `mysql2` is held at 3.25.x: from 3.26 it refuses to fetch the
+  server's RSA key without TLS unless an option is set, and dbgraph does not expose
+  that option yet.
 
 ## [1.1.1] - 2026-07-11
 

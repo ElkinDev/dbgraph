@@ -52,7 +52,7 @@
   "optionalDependencies": {
     "mongodb": "^7.10.1",
     "mssql": "12.8.9",
-    "mysql2": "^3.27.0",
+    "mysql2": "~3.25.0",
     "pg": "^8.22.0"
   },
   "devDependencies": {
