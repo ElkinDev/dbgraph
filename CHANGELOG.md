@@ -5,6 +5,16 @@ All notable changes to this project are documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [Unreleased]
+
+### Security
+
+- **Runtime dependencies updated for published advisories.** `@modelcontextprotocol/sdk`,
+  `mssql` (with `tedious`), `mongodb`, `mysql2` and their transitive packages move to
+  patched versions. `mysql2` is held at 3.25.x: from 3.26 it refuses to fetch the
+  server's RSA key without TLS unless an option is set, and dbgraph does not expose
+  that option yet.
+
 ## [1.1.1] - 2026-07-11
 
 A patch release closing security and correctness defects surfaced by a

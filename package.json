@@ -46,13 +46,13 @@
     "url": "https://github.com/ElkinDev/dbgraph/issues"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.29.0",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "better-sqlite3": "12.11.1"
   },
   "optionalDependencies": {
-    "mongodb": "^7.3.0",
-    "mssql": "12.6.0",
-    "mysql2": "^3.22.5",
+    "mongodb": "^7.10.1",
+    "mssql": "12.8.9",
+    "mysql2": "~3.25.0",
     "pg": "^8.22.0"
   },
   "devDependencies": {
@@ -62,11 +62,11 @@
     "esbuild": "^0.28.1",
     "eslint": "^10.5.0",
     "postject": "^1.0.0-alpha.6",
-    "prettier": "^3.9.4",
+    "prettier": "^3.10.3",
     "testcontainers": "12.0.4",
     "tsup": "^8.5.1",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.63.0",
-    "vitest": "^4.1.9"
+    "typescript-eslint": "^8.76.0",
+    "vitest": "^4.1.12"
   }
 }
