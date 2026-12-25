@@ -46,13 +46,13 @@
     "url": "https://github.com/ElkinDev/dbgraph/issues"
   },
   "dependencies": {
-    "@modelcontextprotocol/sdk": "1.29.0",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "better-sqlite3": "12.11.1"
   },
   "optionalDependencies": {
-    "mongodb": "^7.3.0",
-    "mssql": "12.6.0",
-    "mysql2": "^3.22.5",
+    "mongodb": "^7.10.1",
+    "mssql": "12.8.9",
+    "mysql2": "^3.27.0",
     "pg": "^8.22.0"
   },
   "devDependencies": {
